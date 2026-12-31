@@ -1,0 +1,2 @@
+# -Enterprise-On-Premises-to-AWS-Hybrid-Network-Connectivity
+This project demonstrates the design and deployment of a secure, highly available Hybrid Cloud Network connecting a simulated on-premises enterprise office (192.168.10.0/24) to an AWS Virtual Private Cloud (10.0.0.0/16). Using AWS Site-to-Site VPN with dual IPsec tunnels and Dynamic BGP Routing, the architecture ensures encrypted data transit,.
